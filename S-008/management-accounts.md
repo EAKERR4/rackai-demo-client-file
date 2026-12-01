@@ -1,0 +1,36 @@
+# S-008 Harrow Mill Textiles Ltd: management accounts, 12 months to 30 September 2026
+
+Prepared by the company. Unaudited. Figures in pounds sterling.
+
+## 1. Monthly results
+
+| Month | Revenue | EBITDA as reported |
+|---|---:|---:|
+| October 2025 | 316,000 | 67,000 |
+| November 2025 | 299,000 | 61,000 |
+| December 2025 | 377,000 | 70,000 |
+| January 2026 | 292,000 | 67,000 |
+| February 2026 | 312,000 | 61,000 |
+| March 2026 | 346,000 | 70,000 |
+| April 2026 | 384,000 | 76,000 |
+| May 2026 | 391,000 | 59,000 |
+| June 2026 | 363,000 | 58,000 |
+| July 2026 | 343,000 | 65,000 |
+| August 2026 | 380,000 | 65,000 |
+| September 2026 | 357,000 | 71,000 |
+| Total, 12 months | 4,160,000 | 790,000 |
+
+## 2. Summary
+
+| Measure | Pounds |
+|---|---:|
+| Revenue, 12 months | 4,160,000 |
+| EBITDA as reported | 790,000 |
+| One-off items included in EBITDA as reported | 0 |
+| Net debt at 30 September 2026 | 1,422,000 |
+
+Net debt is the term loan outstanding less cash at bank.
+
+## 3. Notes
+
+There were no one-off items in the 12 months.
