@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-014 Pellow & Sons Joinery Ltd: relationship notes
 
 ## Client

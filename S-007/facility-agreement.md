@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-007 Greythorn Logistics Ltd: facility agreement
 
 Term loan facility agreement between Greythorn Logistics Ltd (the Borrower) and the Bank, dated 23 January 2022.

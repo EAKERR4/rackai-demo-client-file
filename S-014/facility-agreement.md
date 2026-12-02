@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-014 Pellow & Sons Joinery Ltd: facility agreement
 
 Term loan facility agreement between Pellow & Sons Joinery Ltd (the Borrower) and the Bank, dated 22 February 2021.

@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-017 Saltmarsh Seafoods Ltd: relationship notes
 
 ## Client

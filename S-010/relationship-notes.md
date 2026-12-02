@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-010 Kaur Jessop Software Ltd: relationship notes
 
 ## Client

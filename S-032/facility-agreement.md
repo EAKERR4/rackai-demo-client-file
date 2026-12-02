@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-032 Juniper Lane Interiors Ltd: facility agreement
 
 Term loan facility agreement between Juniper Lane Interiors Ltd (the Borrower) and the Bank, dated 16 March 2024.

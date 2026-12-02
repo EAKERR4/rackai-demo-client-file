@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-028 Foxholes Farm Shop Ltd: relationship notes
 
 ## Client

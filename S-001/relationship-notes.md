@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-001 Ashcombe Print Works Ltd: relationship notes
 
 ## Client

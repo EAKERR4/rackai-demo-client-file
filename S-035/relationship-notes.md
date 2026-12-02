@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-035 Millbeck Kitchens Ltd: relationship notes
 
 ## Client

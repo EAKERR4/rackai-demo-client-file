@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-008 Harrow Mill Textiles Ltd: relationship notes
 
 ## Client

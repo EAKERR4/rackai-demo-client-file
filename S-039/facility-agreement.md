@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-039 Ridgeway Security Systems Ltd: facility agreement
 
 Term loan facility agreement between Ridgeway Security Systems Ltd (the Borrower) and the Bank, dated 15 August 2023.

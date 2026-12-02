@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-011 Kestrel Fabrications Ltd: relationship notes
 
 ## Client

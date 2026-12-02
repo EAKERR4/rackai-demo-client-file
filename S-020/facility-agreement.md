@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-020 Vale Street Opticians Ltd: facility agreement
 
 Term loan facility agreement between Vale Street Opticians Ltd (the Borrower) and the Bank, dated 2 August 2022.

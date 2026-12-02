@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-028 Foxholes Farm Shop Ltd: facility agreement
 
 Term loan facility agreement between Foxholes Farm Shop Ltd (the Borrower) and the Bank, dated 10 November 2022.

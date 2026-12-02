@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-017 Saltmarsh Seafoods Ltd: facility agreement
 
 Term loan facility agreement between Saltmarsh Seafoods Ltd (the Borrower) and the Bank, dated 19 December 2024.

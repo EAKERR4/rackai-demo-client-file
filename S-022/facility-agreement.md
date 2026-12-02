@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-022 Yarrow Hotels Ltd: facility agreement
 
 Term loan facility agreement between Yarrow Hotels Ltd (the Borrower) and the Bank, dated 5 August 2021.

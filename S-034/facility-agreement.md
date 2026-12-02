@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-034 Longacre Timber Ltd: facility agreement
 
 Term loan facility agreement between Longacre Timber Ltd (the Borrower) and the Bank, dated 1 September 2023.

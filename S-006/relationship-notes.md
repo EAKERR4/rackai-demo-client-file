@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-006 Fenwick Lane Bakery Ltd: relationship notes
 
 ## Client

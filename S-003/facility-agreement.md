@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-003 Calder Fold Engineering Ltd: facility agreement
 
 Term loan facility agreement between Calder Fold Engineering Ltd (the Borrower) and the Bank, dated 2 September 2021.

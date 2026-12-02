@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-025 Coldharbour Foods Ltd: facility agreement
 
 Term loan facility agreement between Coldharbour Foods Ltd (the Borrower) and the Bank, dated 26 September 2024.

@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-018 Tallis Electrical Contractors Ltd: facility agreement
 
 Term loan facility agreement between Tallis Electrical Contractors Ltd (the Borrower) and the Bank, dated 7 January 2024.

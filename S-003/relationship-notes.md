@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-003 Calder Fold Engineering Ltd: relationship notes
 
 ## Client

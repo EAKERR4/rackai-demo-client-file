@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-005 Elsworth Garden Centre Ltd: facility agreement
 
 Term loan facility agreement between Elsworth Garden Centre Ltd (the Borrower) and the Bank, dated 17 September 2021.

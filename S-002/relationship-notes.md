@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-002 Brindle Valley Dairies Ltd: relationship notes
 
 ## Client

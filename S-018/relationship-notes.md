@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-018 Tallis Electrical Contractors Ltd: relationship notes
 
 ## Client

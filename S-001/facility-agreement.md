@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-001 Ashcombe Print Works Ltd: facility agreement
 
 Term loan facility agreement between Ashcombe Print Works Ltd (the Borrower) and the Bank, dated 17 February 2021.

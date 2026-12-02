@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-002 Brindle Valley Dairies Ltd: facility agreement
 
 Term loan facility agreement between Brindle Valley Dairies Ltd (the Borrower) and the Bank, dated 1 December 2024.

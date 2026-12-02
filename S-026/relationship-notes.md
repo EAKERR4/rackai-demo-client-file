@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-026 Drayton Scaffolding Ltd: relationship notes
 
 ## Client

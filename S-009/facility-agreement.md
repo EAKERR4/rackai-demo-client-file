@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-009 Ingleby Dental Group Ltd: facility agreement
 
 Term loan facility agreement between Ingleby Dental Group Ltd (the Borrower) and the Bank, dated 8 July 2024.

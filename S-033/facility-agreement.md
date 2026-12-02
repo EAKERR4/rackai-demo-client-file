@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-033 Kingsmead Recruitment Ltd: facility agreement
 
 Term loan facility agreement between Kingsmead Recruitment Ltd (the Borrower) and the Bank, dated 12 August 2021.

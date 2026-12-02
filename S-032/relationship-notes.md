@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-032 Juniper Lane Interiors Ltd: relationship notes
 
 ## Client

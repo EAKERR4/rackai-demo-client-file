@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-020 Vale Street Opticians Ltd: relationship notes
 
 ## Client

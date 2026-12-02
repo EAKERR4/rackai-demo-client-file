@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-027 Eastgate Pharmacy Group Ltd: relationship notes
 
 ## Client

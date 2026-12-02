@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-021 Westbury Coachworks Ltd: facility agreement
 
 Term loan facility agreement between Westbury Coachworks Ltd (the Borrower) and the Bank, dated 22 February 2023.

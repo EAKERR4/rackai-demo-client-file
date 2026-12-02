@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-037 Oakhurst Cycles Ltd: facility agreement
 
 Term loan facility agreement between Oakhurst Cycles Ltd (the Borrower) and the Bank, dated 11 August 2024.

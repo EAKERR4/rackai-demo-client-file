@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-016 Redbank Plumbing Supplies Ltd: relationship notes
 
 ## Client

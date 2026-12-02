@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-022 Yarrow Hotels Ltd: relationship notes
 
 ## Client

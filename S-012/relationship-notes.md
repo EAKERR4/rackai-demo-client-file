@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-012 Larchfield Veterinary Ltd: relationship notes
 
 ## Client

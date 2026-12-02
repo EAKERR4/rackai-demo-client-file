@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-009 Ingleby Dental Group Ltd: relationship notes
 
 ## Client

@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-029 Glenmoor Precision Ltd: relationship notes
 
 ## Client

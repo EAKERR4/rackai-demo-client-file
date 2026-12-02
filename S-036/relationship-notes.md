@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-036 Northfield Laundry Services Ltd: relationship notes
 
 ## Client

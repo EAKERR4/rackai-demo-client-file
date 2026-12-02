@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-019 Underwood Packaging Ltd: facility agreement
 
 Term loan facility agreement between Underwood Packaging Ltd (the Borrower) and the Bank, dated 22 June 2021.

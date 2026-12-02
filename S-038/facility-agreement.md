@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-038 Penhallow Boatyard Ltd: facility agreement
 
 Term loan facility agreement between Penhallow Boatyard Ltd (the Borrower) and the Bank, dated 3 March 2021.

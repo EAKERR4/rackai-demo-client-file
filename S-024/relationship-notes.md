@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-024 Beckford Plastics Ltd: relationship notes
 
 ## Client

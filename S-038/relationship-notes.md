@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-038 Penhallow Boatyard Ltd: relationship notes
 
 ## Client

@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-033 Kingsmead Recruitment Ltd: relationship notes
 
 ## Client

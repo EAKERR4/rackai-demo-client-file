@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-029 Glenmoor Precision Ltd: facility agreement
 
 Term loan facility agreement between Glenmoor Precision Ltd (the Borrower) and the Bank, dated 4 October 2023.

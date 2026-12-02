@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-013 Moorgate Signs Ltd: facility agreement
 
 Term loan facility agreement between Moorgate Signs Ltd (the Borrower) and the Bank, dated 10 June 2024.

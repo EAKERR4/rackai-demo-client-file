@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-031 Ironside Landscapes Ltd: facility agreement
 
 Term loan facility agreement between Ironside Landscapes Ltd (the Borrower) and the Bank, dated 10 September 2023.

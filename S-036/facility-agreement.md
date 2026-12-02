@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-036 Northfield Laundry Services Ltd: facility agreement
 
 Term loan facility agreement between Northfield Laundry Services Ltd (the Borrower) and the Bank, dated 17 February 2024.

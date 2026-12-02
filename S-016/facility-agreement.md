@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-016 Redbank Plumbing Supplies Ltd: facility agreement
 
 Term loan facility agreement between Redbank Plumbing Supplies Ltd (the Borrower) and the Bank, dated 10 October 2023.

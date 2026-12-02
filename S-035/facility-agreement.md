@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-035 Millbeck Kitchens Ltd: facility agreement
 
 Term loan facility agreement between Millbeck Kitchens Ltd (the Borrower) and the Bank, dated 27 February 2024.

@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-011 Kestrel Fabrications Ltd: facility agreement
 
 Term loan facility agreement between Kestrel Fabrications Ltd (the Borrower) and the Bank, dated 26 March 2024.

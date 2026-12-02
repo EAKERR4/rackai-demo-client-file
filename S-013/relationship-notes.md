@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-013 Moorgate Signs Ltd: relationship notes
 
 ## Client

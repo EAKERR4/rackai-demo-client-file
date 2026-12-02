@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-037 Oakhurst Cycles Ltd: relationship notes
 
 ## Client

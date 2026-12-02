@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-008 Harrow Mill Textiles Ltd: facility agreement
 
 Term loan facility agreement between Harrow Mill Textiles Ltd (the Borrower) and the Bank, dated 25 July 2022.

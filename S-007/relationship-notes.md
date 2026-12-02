@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-007 Greythorn Logistics Ltd: relationship notes
 
 ## Client

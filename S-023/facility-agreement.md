@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-023 Alder Rise Nurseries Ltd: facility agreement
 
 Term loan facility agreement between Alder Rise Nurseries Ltd (the Borrower) and the Bank, dated 5 April 2024.

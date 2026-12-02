@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-030 Hollins Cross Motors Ltd: relationship notes
 
 ## Client

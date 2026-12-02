@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-006 Fenwick Lane Bakery Ltd: facility agreement
 
 Term loan facility agreement between Fenwick Lane Bakery Ltd (the Borrower) and the Bank, dated 26 June 2023.

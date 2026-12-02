@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-026 Drayton Scaffolding Ltd: facility agreement
 
 Term loan facility agreement between Drayton Scaffolding Ltd (the Borrower) and the Bank, dated 9 May 2024.

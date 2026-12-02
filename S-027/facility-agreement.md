@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-027 Eastgate Pharmacy Group Ltd: facility agreement
 
 Term loan facility agreement between Eastgate Pharmacy Group Ltd (the Borrower) and the Bank, dated 18 July 2024.

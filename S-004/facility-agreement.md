@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-004 Dunmore Care Homes Ltd: facility agreement
 
 Term loan facility agreement between Dunmore Care Homes Ltd (the Borrower) and the Bank, dated 2 May 2022.

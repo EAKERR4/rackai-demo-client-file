@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-012 Larchfield Veterinary Ltd: facility agreement
 
 Term loan facility agreement between Larchfield Veterinary Ltd (the Borrower) and the Bank, dated 16 November 2024.

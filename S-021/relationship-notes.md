@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-021 Westbury Coachworks Ltd: relationship notes
 
 ## Client

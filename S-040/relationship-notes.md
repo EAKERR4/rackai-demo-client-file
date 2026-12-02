@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-040 Stonecroft Dairy Ices Ltd: relationship notes
 
 ## Client

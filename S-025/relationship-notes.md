@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-025 Coldharbour Foods Ltd: relationship notes
 
 ## Client

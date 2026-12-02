@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-030 Hollins Cross Motors Ltd: facility agreement
 
 Term loan facility agreement between Hollins Cross Motors Ltd (the Borrower) and the Bank, dated 13 January 2024.

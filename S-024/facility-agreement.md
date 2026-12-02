@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-024 Beckford Plastics Ltd: facility agreement
 
 Term loan facility agreement between Beckford Plastics Ltd (the Borrower) and the Bank, dated 17 November 2023.

@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-026 Drayton Scaffolding Ltd: management accounts, 12 months to 30 September 2026
 
 Prepared by the company. Unaudited. Figures in pounds sterling.

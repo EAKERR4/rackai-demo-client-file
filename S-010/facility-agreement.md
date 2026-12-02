@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-010 Kaur Jessop Software Ltd: facility agreement
 
 Term loan facility agreement between Kaur Jessop Software Ltd (the Borrower) and the Bank, dated 9 October 2021.

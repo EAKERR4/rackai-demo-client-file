@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-023 Alder Rise Nurseries Ltd: relationship notes
 
 ## Client

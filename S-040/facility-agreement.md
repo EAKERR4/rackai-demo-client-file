@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-040 Stonecroft Dairy Ices Ltd: facility agreement
 
 Term loan facility agreement between Stonecroft Dairy Ices Ltd (the Borrower) and the Bank, dated 11 June 2022.

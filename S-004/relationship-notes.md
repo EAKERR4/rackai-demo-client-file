@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # S-004 Dunmore Care Homes Ltd: relationship notes
 
 ## Client
